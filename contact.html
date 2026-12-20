@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Sidhamrut Herbals</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Georgia, serif;
+            color: #333333;
+            line-height: 1.7;
+        }
+
+        a {
+            color: #1b4d2e;
+            text-decoration: none;
+        }
+
+        header {
+            padding: 14px 5%;
+            border-bottom: 3px solid #4caf50;
+        }
+
+        .nav {
+            max-width: 1100px;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .brand {
+            font-size: 20px;
+            font-weight: bold;
+            white-space: nowrap;
+        }
+
+        nav ul {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        nav li {
+            list-style: none;
+        }
+
+        nav a {
+            display: block;
+            padding: 7px 10px;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            border-radius: 20px;
+        }
+
+        nav a:hover,
+        nav a.active {
+            color: #ffffff;
+            background-color: #1b4d2e;
+        }
+
+        .page-title {
+            padding: 45px 20px;
+            text-align: center;
+            background-color: #f5efe3;
+        }
+
+        .page-title h1 {
+            margin: 0;
+            color: #1b4d2e;
+            font-size: 34px;
+        }
+
+        .page-title p {
+            margin-bottom: 0;
+            color: #555555;
+            font-style: italic;
+        }
+
+        main {
+            width: 90%;
+            max-width: 900px;
+            margin: 45px auto;
+        }
+
+        .contact-box {
+            padding: 30px;
+            border: 1px solid #e3dccb;
+            border-radius: 12px;
+        }
+
+        h2 {
+            color: #1b4d2e;
+        }
+
+        .button {
+            display: inline-block;
+            margin-top: 12px;
+            padding: 11px 22px;
+            color: #ffffff;
+            background-color: #4caf50;
+            border-radius: 24px;
+            font-family: Arial, sans-serif;
+            font-weight: bold;
+        }
+
+        footer {
+            padding: 20px;
+            color: #ffffff;
+            background-color: #1b4d2e;
+            text-align: center;
+            font-family: Arial, sans-serif;
+        }
+
+        .whatsapp {
+            position: fixed;
+            right: 15px;
+            bottom: 15px;
+            padding: 11px 18px;
+            color: #ffffff;
+            background-color: #25d366;
+            border-radius: 25px;
+            font-family: Arial, sans-serif;
+            font-weight: bold;
+        }
+
+        @media (max-width: 800px) {
+            .nav {
+                flex-direction: column;
+            }
+
+            .contact-box {
+                padding: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="nav">
+            <a class="brand" href="index.html">SIDHAMRUT HERBALS</a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="hair-shampoo.html">Hair Shampoo</a></li>
+                    <li><a href="hair-oil.html">Hair Oil</a></li>
+                    <li><a href="body-lotion.html">Body Lotion</a></li>
+                    <li><a href="our-products.html">Our Products</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a class="active" href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <div class="page-title">
+        <h1>Contact Us</h1>
+        <p>We would be happy to help with your product questions.</p>
+    </div>
+    <main>
+        <div class="contact-box">
+            <h2>Get in touch</h2>
+            <p>For questions about Sidhamrut Herbals products, message us on WhatsApp.</p>
+            <p>Sidhamrut Herbals<br>Ferozepur, Punjab, India</p>
+            <a class="button" href="https://wa.me/918054355652" target="_blank">Chat with us on WhatsApp</a>
+        </div>
+    </main>
+    <footer>Sidhamrut Herbals | Ferozepur, Punjab, India</footer>
+    <a class="whatsapp" href="https://wa.me/918054355652" target="_blank">WhatsApp Us</a>
+</body>
+
+</html>

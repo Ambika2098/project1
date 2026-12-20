@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Sidhamrut Herbals</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Georgia, serif;
+            color: #333333;
+            line-height: 1.7;
+        }
+
+        a {
+            color: #1b4d2e;
+            text-decoration: none;
+        }
+
+        header {
+            padding: 14px 5%;
+            border-bottom: 3px solid #4caf50;
+        }
+
+        .nav {
+            max-width: 1100px;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .brand {
+            font-size: 20px;
+            font-weight: bold;
+            white-space: nowrap;
+        }
+
+        nav ul {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        nav li {
+            list-style: none;
+        }
+
+        nav a {
+            display: block;
+            padding: 7px 10px;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            border-radius: 20px;
+        }
+
+        nav a:hover,
+        nav a.active {
+            color: #ffffff;
+            background-color: #1b4d2e;
+        }
+
+        .page-title {
+            padding: 45px 20px;
+            text-align: center;
+            background-color: #f5efe3;
+        }
+
+        .page-title h1 {
+            margin: 0;
+            color: #1b4d2e;
+            font-size: 34px;
+        }
+
+        .page-title p {
+            margin-bottom: 0;
+            color: #555555;
+            font-style: italic;
+        }
+
+        main {
+            width: 90%;
+            max-width: 900px;
+            margin: 45px auto;
+        }
+
+        .about-box {
+            padding: 30px;
+            background-color: #f5efe3;
+            border-radius: 12px;
+        }
+
+        h2 {
+            color: #1b4d2e;
+        }
+
+        .button {
+            display: inline-block;
+            margin-top: 12px;
+            padding: 11px 22px;
+            color: #ffffff;
+            background-color: #4caf50;
+            border-radius: 24px;
+            font-family: Arial, sans-serif;
+            font-weight: bold;
+        }
+
+        footer {
+            padding: 20px;
+            color: #ffffff;
+            background-color: #1b4d2e;
+            text-align: center;
+            font-family: Arial, sans-serif;
+        }
+
+        .whatsapp {
+            position: fixed;
+            right: 15px;
+            bottom: 15px;
+            padding: 11px 18px;
+            color: #ffffff;
+            background-color: #25d366;
+            border-radius: 25px;
+            font-family: Arial, sans-serif;
+            font-weight: bold;
+        }
+
+        @media (max-width: 800px) {
+            .nav {
+                flex-direction: column;
+            }
+
+            .about-box {
+                padding: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="nav">
+            <a class="brand" href="index.html">SIDHAMRUT HERBALS</a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="hair-shampoo.html">Hair Shampoo</a></li>
+                    <li><a href="hair-oil.html">Hair Oil</a></li>
+                    <li><a href="body-lotion.html">Body Lotion</a></li>
+                    <li><a href="our-products.html">Our Products</a></li>
+                    <li><a class="active" href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <div class="page-title">
+        <h1>About Sidhamrut Herbals</h1>
+        <p>A Sanyasi Formula with Modern Science.</p>
+    </div>
+    <main>
+        <div class="about-box">
+            <h2>Herbal care from Ferozepur</h2>
+            <p>Sidhamrut Herbals brings traditional herbal wisdom together with modern science to create personal care products for hair and skin.</p>
+            <p>Our range includes herbal shampoo, hair oil and body lotion. We are proud to be based in Ferozepur, Punjab, India.</p>
+            <p>Founder: Ambika</p>
+            <a class="button" href="our-products.html">Explore Our Products</a>
+        </div>
+    </main>
+    <footer>Sidhamrut Herbals | Ferozepur, Punjab, India</footer>
+    <a class="whatsapp" href="https://wa.me/918054355652" target="_blank">WhatsApp Us</a>
+</body>
+
+</html>

@@ -1,0 +1,398 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Georgia, serif;
+  color: #333333;
+  background-color: #ffffff;
+  line-height: 1.7;
+}
+
+a {
+  text-decoration: none;
+  color: #1b4d2e;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+  background-color: #f5efe3;
+}
+
+h1, h2, h3 {
+  color: #1b4d2e;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.center {
+  text-align: center;
+}
+
+/* ---------- Header and Menu ---------- */
+header {
+  background-color: #ffffff;
+  border-bottom: 3px solid #4caf50;
+  padding: 10px 0;
+}
+
+.nav {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand {
+  font-size: 20px;
+  font-weight: bold;
+  color: #1b4d2e;
+  display: flex;
+  align-items: center;
+}
+
+nav li {
+  display: inline-block;
+  list-style: none;
+}
+
+nav a {
+  display: block;
+  padding: 8px 12px;
+  font-family: Arial, sans-serif;
+  font-size: 15px;
+  border-radius: 20px;
+}
+
+nav a:hover {
+  background-color: #4caf50;
+  color: #ffffff;
+}
+
+nav a.active {
+  background-color: #1b4d2e;
+  color: #ffffff;
+}
+
+/* ---------- Hero and Page Titles ---------- */
+.hero {
+  background-color: #1b4d2e;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero h1 {
+  color: #ffffff;
+  font-size: 44px;
+  text-shadow: 2px 2px 6px #000000;
+}
+
+.hero p {
+  color: #ffffff;
+  font-size: 22px;
+  font-style: italic;
+  margin: 10px 0 25px 0;
+  text-shadow: 2px 2px 6px #000000;
+}
+
+.page-title {
+  background-color: #f5efe3;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.page-title h1 {
+  font-size: 34px;
+}
+
+.page-title p {
+  font-style: italic;
+  color: #555555;
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-block;
+  background-color: #4caf50;
+  color: #ffffff;
+  padding: 12px 26px;
+  border-radius: 30px;
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background-color: #1b4d2e;
+}
+
+.btn.light {
+  background-color: #ffffff;
+  color: #1b4d2e;
+}
+
+/* ---------- Sections ---------- */
+section {
+  padding: 50px 0;
+}
+
+.beige {
+  background-color: #f5efe3;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 30px;
+  margin-bottom: 5px;
+}
+
+.section-sub {
+  text-align: center;
+  color: #666666;
+  margin-bottom: 30px;
+}
+
+/* ---------- Product Cards ---------- */
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.card {
+  display: block;
+  width: 30%;
+  margin: 1.5%;
+  background-color: #ffffff;
+  border: 1px solid #e3dccb;
+  border-radius: 12px;
+  overflow: hidden;
+  text-align: center;
+}
+
+.card:hover {
+  border-color: #4caf50;
+}
+
+.card img {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+}
+
+.card .info {
+  padding: 18px;
+}
+
+.card h3 {
+  margin-bottom: 5px;
+}
+
+.card p {
+  font-size: 15px;
+  color: #555555;
+  margin-bottom: 12px;
+}
+
+.tag {
+  display: inline-block;
+  background-color: #f5efe3;
+  color: #1b4d2e;
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  padding: 3px 12px;
+  border-radius: 12px;
+  margin-bottom: 8px;
+}
+
+.cat-card img {
+  height: 320px;
+}
+
+/* ---------- Features ---------- */
+.features {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.feature {
+  width: 22%;
+  margin: 1%;
+  background-color: #ffffff;
+  padding: 22px;
+  border-top: 4px solid #4caf50;
+  border-radius: 8px;
+  text-align: center;
+}
+
+/* ---------- About and Contact ---------- */
+.split {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.split div {
+  width: 48%;
+}
+
+.split img {
+  width: 48%;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.contact-box {
+  background-color: #ffffff;
+  border: 1px solid #e3dccb;
+  padding: 25px;
+  border-radius: 12px;
+}
+
+.contact-box p {
+  margin-bottom: 8px;
+}
+
+form input, form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border: 1px solid #cccccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+form button {
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+/* ---------- Call To Action ---------- */
+.cta {
+  background-color: #1b4d2e;
+  text-align: center;
+}
+
+.cta h2 {
+  color: #ffffff;
+  margin-bottom: 15px;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  background-color: #1b4d2e;
+  color: #ffffff;
+  padding: 40px 0 15px 0;
+  font-family: Arial, sans-serif;
+  font-size: 15px;
+}
+
+.footer-grid {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.footer-grid div {
+  width: 30%;
+}
+
+footer h3 {
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+footer li {
+  list-style: none;
+  margin-bottom: 5px;
+}
+
+footer a {
+  color: #ffffff;
+}
+
+footer a:hover {
+  color: #a5d6a7;
+}
+
+.social a {
+  display: inline-block;
+  background-color: #4caf50;
+  color: #ffffff;
+  padding: 6px 14px;
+  border-radius: 18px;
+  margin: 0 6px 6px 0;
+  font-size: 14px;
+}
+
+.copy {
+  text-align: center;
+  border-top: 1px solid #4caf50;
+  margin-top: 25px;
+  padding-top: 15px;
+  font-size: 13px;
+}
+
+/* ---------- WhatsApp Button ---------- */
+.whatsapp {
+  position: fixed;
+  right: 15px;
+  bottom: 15px;
+  background-color: #25d366;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  padding: 12px 20px;
+  border-radius: 30px;
+}
+
+.whatsapp:hover {
+  background-color: #1da851;
+}
+
+/* ---------- Mobile Screens ---------- */
+@media (max-width: 800px) {
+  .nav {
+    display: block;
+    text-align: center;
+  }
+
+  .brand {
+    justify-content: center;
+    margin-bottom: 8px;
+  }
+
+  nav a {
+    padding: 6px 10px;
+    font-size: 14px;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+  }
+
+  .card, .feature, .split div, .split img, .footer-grid div {
+    width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .card, .feature, .split div, .split img {
+    margin-bottom: 20px;
+  }
+
+  .footer-grid div {
+    margin-bottom: 20px;
+  }
+}
